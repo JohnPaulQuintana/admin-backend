@@ -1,0 +1,7 @@
+uvicorn main:app --host 0.0.0.0 --port 8000
+
+1. To send a message
+     One PC
+   - http://192.168.1.110:8000/send-message?pc_name=BAJ-LAP-012
+     To all PC
+   - http://192.168.1.110:8000/send-message 
